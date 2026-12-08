@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "TeamPCP: When Your Security Scanner Became the Credential Stealer"
-date: 2026-12-08 21:00:00 +0300
+date: 2026-12-08 18:00:00 +0300
 categories: [Threat Intelligence]
 tags: [supply-chain, github-actions, ci-cd, trivy, kics, litellm, bitwarden, teampcp, cve-2026-33634, detection, blue-team]
 pin: false
-published: false
+published: true
 description: How one stolen bot token turned Trivy, Checkmarx KICS, LiteLLM and the Bitwarden CLI into secret-harvesting implants, and how to harden pipelines against the next one.
 toc: true
 ---
@@ -161,8 +161,6 @@ StepSecurity's key observation: npm Trusted Publishing, as configured here, **di
 - How the February `pull_request_target` exploitation connects to TeamPCP is **inference**; sources name different handles for it.
 - Press coverage later grouped data-theft disclosures at several large organisations with this supply-chain wave, and reported **two arrests in Australia in August 2026**. I haven't been able to verify those links against primary sources, so treat them as reported, not confirmed.
 
-> **[Maeri: if any SCIAT clients ran Trivy/KICS in CI during the windows, add an anonymised note on what the hunt found. Delete this box before publishing.]**
-{: .prompt-danger }
 
 ---
 

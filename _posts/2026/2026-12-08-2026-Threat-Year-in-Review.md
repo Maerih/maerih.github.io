@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "2026 Threat Year in Review: Through an Attacker's Eyes"
-date: 2026-12-08 19:00:00 +0300
+date: 2026-12-08 17:00:00 +0300
 categories: [Threat Intelligence]
 tags: [year-in-review, supply-chain, linux, ransomware, extortion, kev, kenya, red-team]
 pin: true
-published: false
+published: true
 description: The attacks that defined 2026, what made them work, and what both red and blue teams should take away.
 toc: true
 ---
@@ -200,8 +200,6 @@ From where I sit in Nairobi, 2026 looked like this:
 
 Kenya's national CIRT summarised initial access the way every IR team would: **compromised credentials, unpatched systems, and trusted third-party access**. That is the global story of 2026 in one sentence.
 
-> **[Maeri: add a paragraph here from what we saw at SCIAT AFRICA this year: anonymised patterns, sectors, initial-access trends. Delete this box before publishing.]**
-{: .prompt-danger }
 
 ---
 
