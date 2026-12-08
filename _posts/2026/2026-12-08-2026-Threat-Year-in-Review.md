@@ -127,7 +127,7 @@ Nobody exploited anything. They logged in.
 
 ## Social-engineering the AI agent
 
-The most 2026 attack of the year: attackers hijacked **Instagram** accounts by chatting with **Meta's AI support assistant**, claiming to be locked out and persuading it to send password-reset codes to an email address they controlled. Reporting estimates tens of thousands of accounts. The technique was shared openly on Telegram.
+The most 2026 attack of the year: attackers hijacked **Instagram** accounts by chatting with **Meta's AI support assistant**, claiming to be locked out and persuading it to send password-reset codes to an email address they controlled. Meta later told regulators **20,225 accounts** were affected, and attributed it to a recovery code path that skipped the email-ownership check. The technique was shared openly on Telegram.
 
 This is classic help-desk vishing with the human replaced by a model, and it worked for the same reason help-desk vishing works: **the support path had more authority than the authentication path**.
 
@@ -137,7 +137,7 @@ This is classic help-desk vishing with the human replaced by a model, and it wor
 - **Support flows are authentication flows.** Any path that can reset a password, re-bind MFA or change a recovery email needs the same scrutiny as the login page, whether a human or an LLM sits behind it.
 - For red teams: **AI support agents are now in scope.** Test what they will do when you lie to them.
 
-> **Deep dive coming:** "Prompt-Injecting the Help Desk: Social Engineering AI Support Agents"
+> **Deep dive:** [Just Ask the Bot: Social Engineering AI Support Agents](/posts/AI-Support-Agent-Social-Engineering/)
 {: .prompt-tip }
 
 ---
@@ -227,7 +227,7 @@ Kenya's national CIRT summarised initial access the way every IR team would: **c
 |---|---|
 | [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/) | Published |
 | [TeamPCP: When Your Security Scanner Became the Credential Stealer](/posts/TeamPCP-CICD-Supply-Chain/) | Published |
-| Prompt-Injecting the Help Desk: Social Engineering AI Support Agents | Coming soon |
+| [Just Ask the Bot: Social Engineering AI Support Agents](/posts/AI-Support-Agent-Social-Engineering/) | Published |
 | Tracking Ransomware Leak Sites at Scale (building a dark-web TI pipeline) | Coming soon |
 | AI-Assisted Reverse Engineering in 2026 (the sequel to JADX vs AI) | Coming soon |
 
