@@ -55,8 +55,8 @@ I work hands-on with a diverse set of tools and techniques tailored for red team
 
 - 🌐 [Portfolio](https://maerih.github.io/Portfolio/)
 - 🐙 [GitHub](https://github.com/maerih)
-- 🧠 [TryHackMe Profile](https://tryhackme.com/p/yourname)
-- 🎯 [Hack The Box](https://app.hackthebox.com/profile/yourname)
+<!-- TODO: add real username - 🧠 [TryHackMe Profile](https://tryhackme.com/p/yourname) -->
+<!-- TODO: add real username - 🎯 [Hack The Box](https://app.hackthebox.com/profile/yourname) -->
 - 💼 [LinkedIn](https://www.linkedin.com/in/maeri/)
 - 📧 [Email Me](mailto:onyonkamaeriofficial@gmail.com)
 
@@ -75,7 +75,7 @@ I work hands-on with a diverse set of tools and techniques tailored for red team
   font-family: Consolas, 'Lucida Console', 'Courier New', Monaco, Menlo, monospace;
   position: relative;
   display: inline-block;
-  color: #fff;
+  color: var(--heading-color);
   text-transform: uppercase;
   animation: waviy 1s infinite;
   animation-delay: calc(0.1s * var(--i));

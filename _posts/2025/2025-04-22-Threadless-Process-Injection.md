@@ -3,7 +3,7 @@ layout: post
 title: "Threadless Process Injection: Slipping In Silently"
 date: 2025-04-22 19:43:00 +0300
 categories: [Malware Development]
-tags: 
+tags: [process-injection, edr-evasion, windows, shellcode, red-team]
 pin: false
 description: Executing malware using the target’s own threads.
 toc: true

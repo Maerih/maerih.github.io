@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Unicode vs Ascii"
+permalink: /posts/Unicode-Vs-Ascii-copy/
 date: 2024-1-02 19:43:00 +0300
 categories: [Programming]
 tags: 
