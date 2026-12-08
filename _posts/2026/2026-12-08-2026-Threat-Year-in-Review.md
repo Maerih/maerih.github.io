@@ -106,7 +106,7 @@ Do it a few times against `/usr/bin/su` and you have staged shellcode inside a s
 
 The interesting part isn't the bug class; it's **how it was found**. An AI-assisted static-analysis tool helped a human researcher spot an interaction between two subsystems (crypto and page cache) that nobody had looked at together in nine years. Expect more of exactly this in 2027.
 
-> **Deep dive coming:** "Copy Fail (CVE-2026-31431): Detection and Hardening"
+> **Deep dive:** [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/)
 {: .prompt-tip }
 
 ---
@@ -227,7 +227,7 @@ Kenya's national CIRT summarised initial access the way every IR team would: **c
 
 | Post | Status |
 |---|---|
-| Copy Fail (CVE-2026-31431): Detection and Hardening | Coming soon |
+| [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/) | Published |
 | TeamPCP: Anatomy of a CI/CD Credential Stealer | Coming soon |
 | Prompt-Injecting the Help Desk: Social Engineering AI Support Agents | Coming soon |
 | Tracking Ransomware Leak Sites at Scale (building a dark-web TI pipeline) | Coming soon |
