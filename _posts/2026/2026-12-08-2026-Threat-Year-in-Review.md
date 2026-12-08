@@ -47,13 +47,13 @@ It is also the index for a series. The big ones get their own deep-dive posts ov
 
 On **19 March 2026**, an attacker used access left over from an earlier, not-fully-remediated intrusion at Aqua Security to poison **Trivy**, one of the most widely used open-source vulnerability scanners. According to Microsoft's analysis, the attacker:
 
-- **Force-pushed 76 of 77 version tags** in `aquasecurity/trivy-action` and all 7 tags in `setup-trivy`.
+- **Force-pushed 75–76 of 77 version tags** (sources differ) in `aquasecurity/trivy-action` and all 7 tags in `setup-trivy`.
 - Published a malicious **Trivy v0.69.4** binary to GitHub Releases and container registries.
 - Shipped a payload that ran **before** the legitimate scan, harvested secrets from the runner, encrypted them and POSTed them to a typosquatted domain (`scan.aquasecurtiy[.]org`, note the swapped letters).
 
 Pipelines kept going green. The scan still ran. Nobody's build broke.
 
-Microsoft attributes the campaign to an actor calling itself **TeamPCP**, and tracks it moving on to **Checkmarx KICS** (23 March), **LiteLLM** (24 March) and the **Bitwarden CLI** npm package (27 April). Several downstream organisations, including Vercel, OpenAI, and an EU agency, later reported data or key theft linked to the wave, and two alleged members were arrested in Australia in August.
+Microsoft attributes the campaign to an actor calling itself **TeamPCP**, and tracks it moving on to **Checkmarx KICS** (23 March), **LiteLLM** (24 March) and the **Bitwarden CLI** npm package (27 April). TechCrunch later grouped data-theft disclosures at Vercel, OpenAI and an EU agency with this supply-chain wave, and reported two arrests in Australia in August. I could not confirm those links against primary sources, so treat them as reported.
 
 ## Why it worked
 
@@ -81,7 +81,7 @@ If you are doing an assumed-breach or CI/CD assessment, **the scanner step is yo
 - Treat **every secret a compromised runner could read as burned**. Rotate it; don't argue about whether it was "actually" exfiltrated.
 - Alert on outbound connections from runners to domains that are not on an allowlist. A scanner talking to a fresh look-alike domain is about as loud as a signal gets.
 
-> **Deep dive coming:** "TeamPCP: Anatomy of a CI/CD Credential Stealer"
+> **Deep dive:** [TeamPCP: When Your Security Scanner Became the Credential Stealer](/posts/TeamPCP-CICD-Supply-Chain/)
 {: .prompt-tip }
 
 ---
@@ -228,7 +228,7 @@ Kenya's national CIRT summarised initial access the way every IR team would: **c
 | Post | Status |
 |---|---|
 | [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/) | Published |
-| TeamPCP: Anatomy of a CI/CD Credential Stealer | Coming soon |
+| [TeamPCP: When Your Security Scanner Became the Credential Stealer](/posts/TeamPCP-CICD-Supply-Chain/) | Published |
 | Prompt-Injecting the Help Desk: Social Engineering AI Support Agents | Coming soon |
 | Tracking Ransomware Leak Sites at Scale (building a dark-web TI pipeline) | Coming soon |
 | AI-Assisted Reverse Engineering in 2026 (the sequel to JADX vs AI) | Coming soon |
