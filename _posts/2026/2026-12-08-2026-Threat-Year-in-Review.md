@@ -121,9 +121,15 @@ In June, competitive-intelligence company **Klue** disclosed a breach that rippl
 
 Nobody exploited anything. They logged in.
 
+> **Deep dive:** [Klue and the Credential Nobody Revoked](/posts/Klue-Forgotten-Credential/)
+{: .prompt-tip }
+
 ## Instructure / Canvas
 
 **ShinyHunters**, the extortion crew best known for voice-phishing help desks, hit Instructure, the company behind the Canvas learning platform. Reporting puts the stolen data at more than 30 million students and staff. On **7 May**, during university finals, a second attack defaced Canvas login pages. TechCrunch reported that Instructure paid. (ShinyHunters themselves claimed a much larger figure; treat that as a claim.)
+
+> **Deep dive:** [ShinyHunters vs Canvas](/posts/ShinyHunters-Canvas-Extortion/)
+{: .prompt-tip }
 
 ## Social-engineering the AI agent
 
@@ -159,6 +165,9 @@ No ransom note. No decryptor. The goal was damage, and abusing legitimate device
 
 **MDM, EDR and RMM consoles are weapons platforms.** If an attacker gets admin on your device-management plane, "wipe all" is one click. Put phishing-resistant MFA and break-glass approval on those consoles first.
 
+> **Deep dive:** [Stryker and Handala: When Device Management Becomes a Wiper](/posts/Stryker-Handala-MDM-Wipe/)
+{: .prompt-tip }
+
 ---
 
 # 5. Edge Devices and Enterprise Servers Kept Filling the KEV
@@ -175,6 +184,9 @@ The CISA Known Exploited Vulnerabilities catalog told the same story it has for 
 ## The red-team lesson
 
 On external engagements, **the VPN, firewall and file-transfer appliances are still the front door**. Fingerprint versions first; a KEV-listed appliance usually has a public exploit within days.
+
+> **Deep dive:** [331 Exploited Vulnerabilities: What CISA's KEV Says About 2026](/posts/KEV-2026-Edge-Devices/)
+{: .prompt-tip }
 
 ---
 
@@ -200,6 +212,9 @@ From where I sit in Nairobi, 2026 looked like this:
 
 Kenya's national CIRT summarised initial access the way every IR team would: **compromised credentials, unpatched systems, and trusted third-party access**. That is the global story of 2026 in one sentence.
 
+> **Deep dive:** [Kenya & East Africa Threat Landscape 2026](/posts/Kenya-East-Africa-Threat-Landscape-2026/)
+{: .prompt-tip }
+
 
 ---
 
@@ -221,15 +236,31 @@ Kenya's national CIRT summarised initial access the way every IR team would: **c
 
 ---
 
-# Series Roadmap
+# The Full 2026 Series
 
-| Post | Status |
+**Deep dives**
+
+| Post | Topic |
 |---|---|
-| [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/) | Published |
-| [TeamPCP: When Your Security Scanner Became the Credential Stealer](/posts/TeamPCP-CICD-Supply-Chain/) | Published |
-| [Just Ask the Bot: Social Engineering AI Support Agents](/posts/AI-Support-Agent-Social-Engineering/) | Published |
-| Tracking Ransomware Leak Sites at Scale (building a dark-web TI pipeline) | Coming soon |
-| AI-Assisted Reverse Engineering in 2026 (the sequel to JADX vs AI) | Coming soon |
+| [Copy Fail (CVE-2026-31431): Detection and Hardening](/posts/Copy-Fail-CVE-2026-31431/) | Linux kernel LPE |
+| [TeamPCP: When Your Security Scanner Became the Credential Stealer](/posts/TeamPCP-CICD-Supply-Chain/) | CI/CD supply chain |
+| [Just Ask the Bot: Social Engineering AI Support Agents](/posts/AI-Support-Agent-Social-Engineering/) | AI agents & identity |
+| [Stryker and Handala: When Device Management Becomes a Wiper](/posts/Stryker-Handala-MDM-Wipe/) | Destructive attacks |
+| [Klue and the Credential Nobody Revoked](/posts/Klue-Forgotten-Credential/) | SaaS supply chain |
+| [ShinyHunters vs Canvas](/posts/ShinyHunters-Canvas-Extortion/) | Extortion |
+| [331 Exploited Vulnerabilities: What CISA's KEV Says About 2026](/posts/KEV-2026-Edge-Devices/) | Vulnerability data |
+| [Kenya & East Africa Threat Landscape 2026](/posts/Kenya-East-Africa-Threat-Landscape-2026/) | Regional |
+| [Kivuli: Watching Ransomware Leak Sites Safely](/posts/Tracking-Ransomware-Leak-Sites/) | Threat intel engineering |
+| [AI-Assisted Reverse Engineering in 2026](/posts/AI-Assisted-Reverse-Engineering-2026/) | Reverse engineering |
+
+**Hands-on labs**
+
+| Lab | What you build |
+|---|---|
+| [Breaking and Hardening GitHub Actions](/posts/Lab-GitHub-Actions-Hardening/) | Pwn requests, script injection, fixes |
+| [Closing the Copy Fail Door With Kubernetes Seccomp](/posts/Lab-Kubernetes-Seccomp-AF_ALG/) | Seccomp profiles & Pod Security |
+| [A Red-Team Harness for AI Support Agents](/posts/Lab-Red-Teaming-AI-Support-Agents/) | Python test harness |
+| [Detection Engineering With Falco, auditd and Sigma](/posts/Lab-Detection-Engineering-2026/) | Working detections |
 
 ---
 
