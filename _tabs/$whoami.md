@@ -92,7 +92,7 @@ I work hands-on with a diverse set of tools and techniques tailored for red team
 
 <script>
   window.onload = function () {
-    consoleText(['A C++ist,', 'An Exploit Developer,', 'A Pentester,', 'A Hunter,'], 'text', ['tomato', 'rebeccapurple', 'lightblue']);
+    consoleText(['A C++ist,', 'An Exploit Developer,', 'A Pentester,', 'A Hunter,'], 'text', ['var(--t-fg)', 'var(--t-info)', 'var(--t-warn)']);
   };
 
   function consoleText(words, id, colors) {

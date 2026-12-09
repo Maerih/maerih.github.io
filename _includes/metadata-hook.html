@@ -1,0 +1,17 @@
+<!-- Hacker-terminal theme: fonts, early preference restore, terminal UI -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script>
+  (function () {
+    var d = document.documentElement, keys = ['term', 'scan', 'glow', 'font'];
+    try {
+      var p = JSON.parse(localStorage.getItem('maerih-term') || '{}');
+      keys.forEach(function (k) { if (p[k]) d.setAttribute('data-' + k, p[k]); });
+    } catch (e) {}
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches && !d.hasAttribute('data-scan')) {
+      d.setAttribute('data-scan', 'off');
+    }
+  })();
+</script>
+<script src="{{ '/assets/js/terminal.js' | relative_url }}" defer></script>
